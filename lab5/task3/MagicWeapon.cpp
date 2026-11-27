@@ -17,6 +17,7 @@ float MagicWeapon::getDamage() {
     return Weapon::getDamage() + additionalDamage;
 }
 
+// Магический предмет можно использовать повторно.
 void MagicWeapon::attack() {
     std::cout << "Атакуем магическим оружием\n";
 }

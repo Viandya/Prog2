@@ -8,6 +8,7 @@ SingleUseWeapon::SingleUseWeapon()
     : SingleUseWeapon("Метательный нож", 15.0f, 0.5f, WeaponType::ONEHANDED) {}
 
 void SingleUseWeapon::attack() {
+    // У каждого экземпляра свой флаг: использование ножа не расходует дротик.
     if (used) {
         std::cout << "Оружие уже было использовано\n";
     } else {

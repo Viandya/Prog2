@@ -10,6 +10,7 @@ enum class WeaponType {
     CROSSBOW
 };
 
+// Weapon хранит общие характеристики каждого предмета.
 class Weapon {
 
 private:

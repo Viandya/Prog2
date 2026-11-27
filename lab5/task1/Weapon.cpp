@@ -29,10 +29,12 @@ void Weapon::setDamage(float damage) {
 }
 
 bool Weapon::isTooHeavy(float maxWeight) {
+    // При весе ровно на пределе предмет ещё можно взять.
     return maxWeight < weight;
 }
 
 float Weapon::getTotalWeight(const Weapon& other) {
+    // Передаём вес второго предмета в перегрузку, принимающую число.
     return getTotalWeight(other.weight);
 }
 

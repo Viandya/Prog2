@@ -2,6 +2,7 @@
 
 #include <string>
 
+// Поля структуры открыты по умолчанию, поэтому main заполняет их напрямую.
 struct Player {
     int id;
     std::string login;

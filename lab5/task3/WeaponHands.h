@@ -6,6 +6,7 @@
 template <typename Left, typename Right>
 class WeaponHands {
 private:
+    // В руках хранятся копии предметов, у каждой своё состояние.
     Left leftWeapon;
     Right rightWeapon;
 

@@ -25,6 +25,7 @@ float Weapon::getWeight() {
 }
 
 void Weapon::setDamage(float damage) {
+    // Меняется только базовая часть урона предмета.
     this->damage = damage; // Отличаем поле объекта от одноимённого параметра
 }
 
@@ -44,6 +45,7 @@ WeaponType Weapon::getType() {
     return type;
 }
 
+// Оба оператора сравнивают полный урон с учётом магического бонуса.
 bool Weapon::operator>(Weapon& other) {
     return getDamage() > other.getDamage();
 }

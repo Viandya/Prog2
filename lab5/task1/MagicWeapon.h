@@ -2,6 +2,7 @@
 
 #include "Weapon.h"
 
+// Посох и магический кинжал наследуют от Weapon методы работы с весом и уроном.
 class MagicWeapon : public Weapon {
 private:
     float additionalDamage; // Дополнительный магический урон
