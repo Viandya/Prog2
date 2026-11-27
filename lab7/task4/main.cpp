@@ -1,11 +1,7 @@
+#include "VectorOutput.h"
 #include "Settings.h"
 #include <iostream>
 #include <vector>
-
-void printVector(const std::vector<float>& numbers) {
-    for (float number : numbers) std::cout << number << ' ';
-    std::cout << '\n';
-}
 
 int main() {
     std::vector<float> numbers;
